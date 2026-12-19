@@ -1,0 +1,606 @@
+{
+ "2026-12-16": {
+  "tarih": "2026-12-16",
+  "dosya": {
+   "konu": "Benzine ödediğin paranın ne kadarı vergi?",
+   "giris": "Petrol ucuzladı, pompa kıpırdamadı. Fark vergiye gitti: her 100 liranın 38'i.",
+   "sorular": [
+    {
+     "soru": "100 liralık benzinin ne kadarı vergi?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "rapor",
+       "yayin": "EPDK",
+       "yazar": "EPDK",
+       "baslik": "Petrol ve LPG Piyasası Fiyatlandırma Raporu, Kasım 2026",
+       "url": "https://www.epdk.gov.tr/Detay/DownloadDocument?id=5NiIOEb/D80=",
+       "sure_dk": 10,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "rapor",
+       "yayin": "PETDER",
+       "yazar": "PETDER (BDO derlemesi)",
+       "baslik": "PETDER 2025 Sektör Raporu",
+       "url": "https://www.petder.org.tr/Uploads/Document/597b46e9-ca8d-4ff5-8fbe-b89471723fb2.pdf",
+       "sure_dk": 15,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Bu oran bu yıl neden inip çıktı?",
+     "icerikler": [
+      {
+       "rozet": "DİNLE",
+       "tur": "podcast",
+       "yayin": "Mesele Ekonomi",
+       "yazar": "Ömer Gencal, Murat Aysan",
+       "baslik": "Eşel Mobil Kalkıyor, Zamlar Kapıda! Mehmet Şimşek'in 2027 Planı Tutar mı?",
+       "url": "https://podcasts.apple.com/tr/podcast/e%C5%9Fel-mobil-kalk%C4%B1yor-zamlar-kap%C4%B1da-mehmet-%C5%9Fim%C5%9Fekin-2027/id1619498436?i=1000807094068",
+       "sure_dk": 38,
+       "baslangic": "11:40",
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "Anadolu Ajansı",
+       "yazar": "AA",
+       "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
+       "sure_dk": 2,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Devlet ne kaybetti, şimdi ne geri istiyor?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "NTV",
+       "yazar": "NTV",
+       "baslik": "Bakan Şimşek: Mali disiplini koruyacağız",
+       "url": "https://www.ntv.com.tr/ntvpara/bakan-simsek-mali-disiplini-koruyacagiz-1754360",
+       "sure_dk": 3,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "Diken",
+       "yazar": "Fazlı Gök",
+       "baslik": "Motorine ve benzine indirim yok, ÖTV zammı var",
+       "url": "https://www.diken.com.tr/motorin-ve-benzine-indirim-yok-otv-zammi-var/",
+       "sure_dk": 3,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "köşe yazısı",
+       "yayin": "Sözcü",
+       "yazar": "Ozan Bingöl",
+       "baslik": "Asgari ücretten eşel mobile 2027 bütçesi",
+       "url": "https://www.sozcu.com.tr/asgari-ucretten-esel-mobile-2027-butcesi-p371823",
+       "sure_dk": 5,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Avrupa'da benzinin ne kadarı vergi?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "makale",
+       "yayin": "Euronews",
+       "yazar": "Piero Cingari",
+       "baslik": "Avrupa'da akaryakıt vergileri: benzine en çok hangi ülke vergi koyuyor",
+       "url": "https://tr.euronews.com/2026/09/22/avrupada-akaryakit-vergileri-benzine-en-cok-hangi-ulke-vergi-koyuyor",
+       "sure_dk": 4,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "rapor",
+       "yayin": "Avrupa Komisyonu",
+       "yazar": "Avrupa Komisyonu (DG ENER)",
+       "baslik": "Avrupa Komisyonu haftalık petrol bülteni",
+       "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+       "sure_dk": 5,
+       "baslangic": null,
+       "dil": "İngilizce",
+       "ucretli": false
+      }
+     ]
+    }
+   ]
+  },
+  "kaynaklar": [
+   {
+    "cat": "Ekonomi",
+    "title": "Petrol ucuzladı, indirim pompaya değil vergiye gitti",
+    "kaynaklar": [
+     {
+      "ad": "Resmî Gazete, Karar 12131 (16 Aralık 2026)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf"
+     },
+     {
+      "ad": "NTV, ÖTV yeniden belirlendi",
+      "url": "https://www.ntv.com.tr/turkiye/benzin-ve-motorinde-otv-yeniden-belirlendi-1755710"
+     },
+     {
+      "ad": "Cumhuriyet, akaryakıt fiyatları 16 Aralık",
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-16-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565322"
+     },
+     {
+      "ad": "Petrol Ofisi fiyat listesi",
+      "url": "https://www.petrolofisi.com.tr/akaryakit-fiyatlari"
+     }
+    ]
+   },
+   {
+    "cat": "Çalışma",
+    "title": "Asgari ücrette ikinci tur bitti: rakam yok, işçi masada yok",
+    "kaynaklar": [
+     {
+      "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı / CNBC-e, ikinci toplantı",
+      "url": "https://www.cnbce.com/haberler/2027-asgari-ucret-gorusmeleri-basladi-isikhandan-sosyal-diyalog-vurgusu-h43606"
+     },
+     {
+      "ad": "TÜRK-İŞ, Kasım 2026 açlık ve yoksulluk sınırı",
+      "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/"
+     },
+     {
+      "ad": "Gazete Oksijen, TÜRK-İŞ komisyona katılmayacak",
+      "url": "https://gazeteoksijen.com/ekonomi/turk-is-asgari-ucret-tespit-komisyonuna-katilmayacak-298745"
+     },
+     {
+      "ad": "Sözcü, üçüncü toplantı",
+      "url": "https://www.sozcu.com.tr/asgari-ucret-ucuncu-toplanti-tarihi-belli-oldu-p390078"
+     }
+    ]
+   },
+   {
+    "cat": "Ekonomi",
+    "title": "Konut fiyatları %19,5 arttı ama enflasyonun gerisinde kaldı",
+    "kaynaklar": [
+     {
+      "ad": "TCMB Konut Fiyat Endeksi, Kasım 2026 (bülten)",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES"
+     },
+     {
+      "ad": "TCMB KFE sayfası",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/"
+     }
+    ]
+   },
+   {
+    "cat": "Dünya",
+    "title": "Seçim, esir, Moskova: Ukrayna'da meşruiyet pazarlığı",
+    "kaynaklar": [
+     {
+      "ad": "Meduza, esir takasının ilk aşaması",
+      "url": "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"
+     },
+     {
+      "ad": "Kyiv Independent, Trump'ın G20 kapanışı",
+      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
+     },
+     {
+      "ad": "Ukrainska Pravda, Zelenskiy",
+      "url": "https://www.pravda.com.ua/news/2026/12/16/8067951/"
+     },
+     {
+      "ad": "RFE/RL",
+      "url": "https://www.rferl.org/a/trump-putin-ukraine-deal-zelenskyy-g20-summit/33920774.html"
+     },
+     {
+      "ad": "Euronews, takasın ikinci aşaması (16 Aralık)",
+      "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
+     }
+    ]
+   },
+   {
+    "cat": "Dünya",
+    "title": "F-35'te ses yükseldi, kayıt değişmedi",
+    "kaynaklar": [
+     {
+      "ad": "Al Jazeera, F-35'te G20'de ne değişti",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20"
+     },
+     {
+      "ad": "Türkiye Gazetesi, ABD Dışişleri'nden F-35 mesajı",
+      "url": "https://www.turkiyegazetesi.com.tr/dunya/abd-disislerinden-turkiyeye-yeni-f-35-mesaji-iki-ulkenin-trumpa-sunacagi-talepler-bel-1836150"
+     },
+     {
+      "ad": "bianet, Trump: Erdoğan S-400 sorununu halletti",
+      "url": "https://bianet.org/haber/trump-tan-turkiye-ye-f-35-sozu-erdogan-s-400-sorununu-halletti-verecegiz-326377"
+     }
+    ]
+   },
+   {
+    "cat": "Çalışma",
+    "title": "2,2 milyon emekli hâlâ bir işverene bağlı çalışıyor",
+    "kaynaklar": [
+     {
+      "ad": "SGK Aylık İstatistik Bülteni, Eylül 2026 (Tablo 7.3)",
+      "url": "https://www.sgk.gov.tr/Istatistik/Aylik/"
+     },
+     {
+      "ad": "Hürriyet, Noyan Doğan: Her 4 emekliden 1'i çalışıyor",
+      "url": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/her-4-emekliden-1i-calisiyor-43415630"
+     },
+     {
+      "ad": "Dünya, Ocak 2027 emekli zammı ilk tablo",
+      "url": "https://www.dunya.com/ekonomi/ssk-ve-bag-kur-emeklilerinin-5-aylik-zam-orani-netlesti-iste-ocak-2027-maas-artisinda-ilk-tablo-haberi-849737"
+     }
+    ]
+   },
+   {
+    "cat": "Ekonomi",
+    "title": "Kredi freni 13 ay uzadı",
+    "kaynaklar": [
+     {
+      "ad": "Resmî Gazete, Tebliğ 2026/13",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm"
+     }
+    ]
+   },
+   {
+    "cat": "Dil",
+    "title": "Yılın kelimesi: agency",
+    "kaynaklar": [
+     {
+      "ad": "Merriam-Webster, 13 Aralık 2026",
+      "url": "https://www.merriam-webster.com/wordplay/word-of-the-year"
+     }
+    ]
+   }
+  ],
+  "videolar": [
+   {
+    "baslik": "Günün özeti: benzin ÖTV, asgari ücret, konut fiyatları (YouTube)",
+    "url": "https://youtube.com/shorts/M79PgcQWJdg"
+   },
+   {
+    "baslik": "Benzine ödediğin paranın ne kadarı vergi? (YouTube)",
+    "url": "https://youtube.com/shorts/vUbfn8Su_vE"
+   },
+   {
+    "baslik": "Dosya videosu (Instagram Reels)",
+    "url": "https://www.instagram.com/reel/DhBB-_dsP8D/"
+   }
+  ]
+ },
+ "2026-12-17": {
+  "tarih": "2026-12-17",
+  "dosya": {
+   "konu": "Sevdiğin dizi neden erken bitti?",
+   "giris": "Hande Erçel'li Aşk ve Gözyaşı 7. bölümde bitti. Kenan İmirzalıoğlu'lu A.B.İ. ikinci sezonunda yarıda kaldı.",
+   "sorular": [
+    {
+     "soru": "Kaderini kim belirliyor?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "Haber Gazetesi",
+       "yazar": "Burcu Tek",
+       "baslik": "Telefondan dizi izleyen reytinge sayılıyor mu?",
+       "url": "https://www.habergazetesi.com.tr/telefondan-dizi-izleyen-reytinge-sayiliyor-mu",
+       "sure_dk": 3,
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "rapor",
+       "yayin": "TİAK",
+       "yazar": "TİAK A.Ş.",
+       "baslik": "TİAK: Televizyon izleyici ölçümünün künyesi",
+       "url": "https://www.tiak.com.tr/upload/dosyalar/olcumun_kunyesi_en.pdf",
+       "sure_dk": 4,
+       "baslangic": null,
+       "dil": "İngilizce",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Bölüm neden iki buçuk saat?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "Milli Gazete",
+       "yazar": "Haber Merkezi",
+       "baslik": "Televizyon dizileri için tarihi karar: Bir dönem kapanıyor",
+       "url": "https://www.milligazete.com.tr/televizyon-dizileri-icin-tarihi-karar-bir-donem-kapaniyor",
+       "sure_dk": "1-2",
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "makale",
+       "yayin": "I learned Turkish from 'Diriliş Ertuğrul' (Substack)",
+       "yazar": "Zutano",
+       "baslik": "Türk dizilerini farklı kılan her şey bölümlerin uzunluğundan",
+       "url": "https://zutano.substack.com/p/everything-thats-different-about",
+       "sure_dk": 12,
+       "baslangic": null,
+       "dil": "İngilizce",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "İyi izlenen dizi neden batıyor?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "makale",
+       "yayin": "Financial Times",
+       "yazar": "Financial Times (Parrot Analytics'in yeniden yayımı)",
+       "baslik": "Yüksek enflasyon Türk dizi balonunu deldi",
+       "url": "https://www.parrotanalytics.com/press/high-inflation-punctures-turkeys-tv-soap-bubble/",
+       "sure_dk": null,
+       "baslangic": null,
+       "dil": "İngilizce",
+       "ucretli": false
+      },
+      {
+       "rozet": "OKU",
+       "tur": "makale",
+       "yayin": "Forbes Türkiye",
+       "yazar": "Ece Şahan",
+       "baslik": "Ses, kamera, oyun",
+       "url": "https://www.forbes.com.tr/haberler/ses-kamera-oyun",
+       "sure_dk": "20-24",
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Faturayı kim ödüyor?",
+     "icerikler": [
+      {
+       "rozet": "OKU",
+       "tur": "haber",
+       "yayin": "Gazete Oksijen",
+       "yazar": "Murat Yancı",
+       "baslik": "Demirören Medya TV Grup Başkanı Yancı: Dizilerin toptan kaldırılması bile tartışılıyor",
+       "url": "https://gazeteoksijen.com/turkiye/demiroren-medya-tv-grup-baskani-yanci-dizilerin-toptan-kaldirilmasi-bile-tartisiliyor-295289",
+       "sure_dk": "4-5",
+       "baslangic": null,
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "DİNLE",
+       "tur": "podcast",
+       "yayin": "Medyascope",
+       "yazar": "Spoiler Serbest podcast'inde dile getirilen tartışma",
+       "baslik": "The Diplomat'ta dengeler değişti, Tuzlu Kahve neden beklentileri karşılayamadı? (Spoiler Serbest)",
+       "url": "https://podcasts.apple.com/tr/podcast/the-diplomatta-dengeler-de%C4%9Fi%C5%9Fti-tuzlu-kahve-neden/id1048450387?i=1000800538613",
+       "sure_dk": 44,
+       "baslangic": "33:57",
+       "dil": "Türkçe",
+       "ucretli": false
+      },
+      {
+       "rozet": "DİNLE",
+       "tur": "podcast",
+       "yayin": "Kutsal Motor",
+       "yazar": "Kutsal Motor",
+       "baslik": "Dizi Sektörü Krizde, Rezil Bir Sahne, Reaksiyon: Tuba Ünsal, Trumpizmin Sonu mu? (Üçlü Format #71)",
+       "url": "https://podcasts.apple.com/tr/podcast/dizi-sekt%C3%B6r%C3%BC-krizde-rezil-bir-sahne-reaksiyon-tuba/id1509975491?i=1000801639545",
+       "sure_dk": 114,
+       "baslangic": "39:55",
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    },
+    {
+     "soru": "Ayrıca",
+     "icerikler": [
+      {
+       "rozet": "DİNLE",
+       "tur": "podcast",
+       "yayin": "Madalyonun İki Yüzü (15. bölüm)",
+       "yazar": "Övgü ve Öykü",
+       "baslik": "Dizi Sektörü Bitiyor mu? Şiddet, Revizeler ve Kaybolan Aile Dizileri",
+       "url": "https://podcasts.apple.com/tr/podcast/dizi-sekt%C3%B6r%C3%BC-bitiyor-mu-%C5%9Fiddet-revizeler-ve-kaybolan/id1862083667?i=1000764674557",
+       "sure_dk": 28,
+       "baslangic": "04:41",
+       "dil": "Türkçe",
+       "ucretli": false
+      }
+     ]
+    }
+   ]
+  },
+  "kaynaklar": [
+   {
+    "cat": "Dünya · Ekonomi",
+    "title": "Made in Europe: Türk arabası AP'nin listesinde yok",
+    "kaynaklar": [
+     {
+      "ad": "Avrupa Parlamentosu basın bülteni: Made in Europe, MEPs ready to start negotiations (17.12.2026)",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations"
+     },
+     {
+      "ad": "Avrupa Parlamentosu basın bülteni: komite tutumu (14.12.2026)",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/made-in-eu-meps-propose-changes-to-landmark-eu-industry-protection-law"
+     },
+     {
+      "ad": "AB Konseyi Genel Sekreterliği notu ST 16058/26 (26.11.2026)",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16058-2026-INIT/en/pdf"
+     },
+     {
+      "ad": "Anadolu Ajansı (17.12.2026)",
+      "url": "https://www.aa.com.tr/tr/ekonomi/avrupa-parlamentosu-made-in-eu-kurallari-icin-muzakerelere-baslama-karari-aldi/4162760"
+     },
+     {
+      "ad": "Serbestiyet: Made in EU'da kritik gün (17.12.2026)",
+      "url": "https://serbestiyet.com/haberler/ekonomi/made-in-euda-kritik-gun-ab-ulkeleri-bugun-yeniden-masada-turkiye-otomotivde-hala-kapsam-disi-255936/"
+     },
+     {
+      "ad": "BirGün: AP müzakere kararı (17.12.2026)",
+      "url": "https://www.birgun.net/haber/avrupa-parlamentosu-made-in-eu-yasasini-muzakere-etme-karari-aldi-turkiye-nasil-etkilenecek-752585"
+     },
+     {
+      "ad": "BirGün: Ankara'dan tepki, Bozay (17.12.2026)",
+      "url": "https://www.birgun.net/haber/ankara-dan-made-in-eu-tepkisi-geldigimiz-asama-zorlu-bir-asama-752590"
+     },
+     {
+      "ad": "Diken: Türkiye için neden önemli (17.12.2026)",
+      "url": "https://www.diken.com.tr/made-in-eu-icin-muzakere-onayi-turkiye-icin-neden-onemli/"
+     },
+     {
+      "ad": "Habertürk: Süreç nasıl ilerleyecek (17.12.2026)",
+      "url": "https://www.haberturk.com/ekonomi/made-in-eu-da-onay-cikti-bundan-sonra-surec-nasil-ilerleyecek-3935758"
+     },
+     {
+      "ad": "Mahfi Eğilmez: Gümrük Birliği ve Made in EU Krizi (17.12.2026)",
+      "url": "https://www.mahfiegilmez.com/2026/12/gumruk-birligi-ve-made-in-eu-krizi.html"
+     },
+     {
+      "ad": "Yetkin Report: Made in Europe açmazı (16.12.2026)",
+      "url": "https://yetkinreport.com/2026/12/16/made-in-europe-acmazi-erdoganin-son-cabalari-durumu-degistirir-mi/"
+     },
+     {
+      "ad": "Cyprus Mail: MEPs agree new Made in EU bill (14.12.2026)",
+      "url": "https://cyprus-mail.com/2026/12/14/meps-agree-new-made-in-eu-bill-to-move-turkey-a-step-further-away"
+     },
+     {
+      "ad": "electrive: EU Parliament committees refine Made in Europe rules (15.12.2026)",
+      "url": "https://electrive.com/2026/12/15/eu-parliament-committees-refine-made-in-europe-rules"
+     },
+     {
+      "ad": "EUobserver: Made in Europe and low-carbon rules up for debate (11.11.2026; ödeme duvarı)",
+      "url": "https://euobserver.com/248217/made-in-europe-and-low-carbon-rules-up-for-debate-as-eu-eyes-industrial-law-deal/"
+     },
+     {
+      "ad": "OİB Kasım 2026 ihracat açıklaması, aktaran memurlar.net (06.12.2026)",
+      "url": "https://www.memurlar.net/haber/1186350/"
+     },
+     {
+      "ad": "OİB Kasım 2026 ihracat açıklaması, aktaran politikam.com",
+      "url": "https://www.politikam.com/otomotiv-ihracati-kasimda-34-milyar-dolari-asti-oib-baskani-kemal-yazicidan-ihracatta-rekabet-gucu-aciklamasi"
+     }
+    ]
+   },
+   {
+    "cat": "Hukuk · Mülkiyet",
+    "title": "Hisseli tapu: AYM \"fiilî kullanım\"ı iptal etti",
+    "kaynaklar": [
+     {
+      "ad": "Resmî Gazete 33463: AYM E.2026/22 K.2026/179",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf"
+     },
+     {
+      "ad": "Hukuki Haber: Av. Filiz Sütçigil, Bir Tel Örgü Mülkiyet Hakkını Belirleyebilir mi? (17.12.2026)",
+      "url": "https://www.hukukihaber.net/bir-tel-orgu-mulkiyet-hakkini-belirleyebilir-mi-1"
+     },
+     {
+      "ad": "Anadolu Ajansı (17.12.2026)",
+      "url": "https://www.aa.com.tr/tr/gundem/aym-hisseli-arazilerin-fiili-kullanima-gore-mustakil-hale-getirilmesini-saglayan-ibareyi-iptal-etti/4162508"
+     },
+     {
+      "ad": "Ekonomist (17.12.2026)",
+      "url": "https://www.ekonomist.com.tr/emlak/hisseli-tapularda-kurallar-degisiyor-aym-o-duzenlemeyi-iptal-etti--82023"
+     },
+     {
+      "ad": "Habertürk (17.12.2026; AA metni)",
+      "url": "https://www.haberturk.com/ekonomi/aym-hisseli-arazilerin-fiili-kullanima-gore-mustakil-hale-getirilmesini-saglayan-ibareyi-iptal-etti-3935781"
+     },
+     {
+      "ad": "AİHM: 1 No'lu Protokol 1. madde rehberi (31.08.2026)",
+      "url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_1_protocol_1_eng"
+     },
+     {
+      "ad": "Almanya BauGB §56",
+      "url": "https://www.gesetze-im-internet.de/bbaug/__56.html"
+     },
+     {
+      "ad": "Dr. Hüseyin Bilgin: 7153 ve 7181 sayılı kanunlarla İmar Kanunu değişiklikleri, AndHD 2020 (18. madde bölümü)",
+      "url": "https://dergipark.org.tr/en/download/article-file/1287420"
+     },
+     {
+      "ad": "Çepni ve Doğuyıldız: Arazi ve Arsa Düzenlemelerinde 2020 değişiklikleri, TAYD 2022 (hisse çözümleme bölümü)",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2362344"
+     }
+    ]
+   },
+   {
+    "cat": "Ekonomi",
+    "title": "AB'de 100 avroluk sepet Türkiye'de 53 avro",
+    "kaynaklar": [
+     {
+      "ad": "Eurostat Statistics Explained: GDP per capita, consumption per capita and price level indices (17.12.2026)",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=GDP_per_capita,_consumption_per_capita_and_price_level_indices"
+     },
+     {
+      "ad": "Eurostat Statistics Explained: Comparative price levels of consumer goods and services (17.12.2026)",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services"
+     },
+     {
+      "ad": "Eurostat veri tabanı prc_ppp_ind_1 (API; güncelleme 17.12.2026 11:00)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=TR&geo=EU27_2020&time=2023&time=2024&time=2025&lang=EN"
+     },
+     {
+      "ad": "Ekonomist (AA): AB'de 100 Euro'luk sepet Türkiye'de 53 Euro (17.12.2026)",
+      "url": "https://www.ekonomist.com.tr/ekonomi-haberleri/tuik-acikladi-ab-de-100-euro-luk-sepet-turkiye-de-53-euro-ya-doluyor-82043"
+     },
+     {
+      "ad": "Karar: Avrupa'nın refah haritası (17.12.2026)",
+      "url": "https://www.karar.com/ekonomi-haberleri/avrupanin-refah-haritasi-belli-oldu-turkiye-ab-ortalamasinin-yuzde-33-2090952"
+     },
+     {
+      "ad": "Turkish Minute: Turkey's income gap with EU widens despite low prices (18.06.2026)",
+      "url": "https://turkishminute.com/2026/06/18/turkeys-income-gap-with-eu-widens-despite-low-prices/"
+     },
+     {
+      "ad": "Türkiye Today: €100 basket costs €51 (17.12.2025; 2024 verisi)",
+      "url": "https://www.turkiyetoday.com/business/turkiye-nearly-halves-eu-prices-as-a-100-basket-costs-51-eurostat-3211493"
+     },
+     {
+      "ad": "Mahfi Eğilmez: Dolar kuru gerçeği ne kadar yansıtıyor (11.08.2026)",
+      "url": "https://www.mahfiegilmez.com/2026/08/dolar-kuru-gercegi-ne-kadar-yanstyor.html"
+     },
+     {
+      "ad": "CNBC-e: Eğilmez 65 TL hesabı (12.08.2026)",
+      "url": "https://www.cnbce.com/haberler/dolar-kuru-icin-dikkat-ceken-hesap-mahfi-egilmez-65-tl-seviyesini-isaret-etti-h34849"
+     }
+    ]
+   }
+  ],
+  "videolar": []
+ }
+}
